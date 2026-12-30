@@ -1,4 +1,7 @@
 import React from "react";
+import { Demographics } from "./comp/card/demographic";
+import { Bio } from "./comp/card/bio";
+import { Socials } from "./comp/card/socials";
 
 export default function Card() {
     const user = {
@@ -27,51 +30,9 @@ export default function Card() {
                     }
                 }
             >
-                {/*Demographics Component*/}
-                <img
-                    src={user.profileIcon}
-                    width={user.imgSize}
-                    height={user.imgSize}
-                    style={
-                        {
-                            border: "2px solid green",
-                            borderRadius: "50%"
-                        }
-                    }
-                />
-                <h2>
-                    Ray Fradella
-                </h2>
-                <h4>
-                    Web Developer
-                </h4>
-                {/*Bio Component*/}
-                <p>
-                    ASP.NET MVC and PHP developer with over 7 years of industry experience. Continuously learning new tecniques and keeping up to date on current trends.
-                </p>
-                {/*Socials Component*/}
-                <div style={
-                        {
-                            display: "flex",
-                            padding: "5px",
-                            justifyContent: "space-evenly"
-                        }
-                    }
-                >
-                    <img
-                        src={user.githubIcon}
-                        width={user.imgSize/2}
-                    />
-                    <img
-                        src={user.linkedinIcon}
-                        width={user.imgSize/2}
-                    />
-                    <img
-                        src={user.emailIcon}
-                        width={user.imgSize/2}
-                    />
-                </div>
-
+                <Demographics user = {user}/>
+                <Bio />
+                <Socials user = {user}/>
             </div>
         </>
     )

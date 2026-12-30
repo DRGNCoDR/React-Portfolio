@@ -6,4 +6,4 @@ A simple react portfolio card. Currently only planned to be a small card but may
 - [x] Name and biography.
 - [ ] Skills list.
 - [ ] Social media links.
-- [ ] Reusable profile components
+- [x] Reusable profile components
