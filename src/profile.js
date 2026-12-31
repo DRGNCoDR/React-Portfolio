@@ -12,7 +12,7 @@ export default function Profile() {
         githubIcon: "https://img.icons8.com/?size=100&id=AZOZNnY73haj&format=png&color=000000",
         linkedinIcon: "https://img.icons8.com/?size=100&id=xuvGCOXi8Wyg&format=png&color=000000",
         emailIcon: "https://img.icons8.com/?size=100&id=19673&format=png&color=000000",
-        imgSize: 100
+        imgSize: 75
     }
 
     let isCardMode = true
@@ -26,12 +26,13 @@ export default function Profile() {
                 isCardMode ? (
                     <div style={
                             {
-                                border: "2px solid green",
+                                border: "3px solid green",
                                 borderRadius: "10px",
                                 padding: "5px",
-                                textAlign: "center",
+                                margin: "auto",
                                 width: "30%",
-                                background: "darkslategray",
+                                minWidth: "450px",
+                                background: "#1b3fa72e",
                                 color: "white"
                             }
                         }

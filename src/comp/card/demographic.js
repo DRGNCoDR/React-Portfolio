@@ -10,19 +10,19 @@ export function Demographics(user) {
                 height={userData.imgSize}
                 style={
                     {
-                        border: "2px solid green",
-                        borderRadius: "50%"
+                        border: "3px solid green",
+                        borderRadius: "60%"
                     }
                 }
             />
-            <h2>
-                <pre>
+            <pre>
+                <h1>
                     {userData.user.fname} {userData.user.lname}
-                </pre>
-            </h2>
-            <h4>
-                {userData.user.profession}
-            </h4>
+                </h1>
+                <h2>
+                    {userData.user.profession}
+                </h2>
+            </pre>
         </>
     )
 }
