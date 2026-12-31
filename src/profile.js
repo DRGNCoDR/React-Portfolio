@@ -1,0 +1,50 @@
+import React from "react";
+import { Demographics } from "./comp/card/demographic";
+import { Bio } from "./comp/card/bio";
+import { Socials } from "./comp/card/socials";
+
+export default function Profile() {
+    const user = {
+        fname: "Ray",
+        lname: "Fradella",
+        profession: "Web Developer",
+        profileIcon: "https://react.dev/images/docs/scientists/yXOvdOSs.jpg",
+        githubIcon: "https://img.icons8.com/?size=100&id=AZOZNnY73haj&format=png&color=000000",
+        linkedinIcon: "https://img.icons8.com/?size=100&id=xuvGCOXi8Wyg&format=png&color=000000",
+        emailIcon: "https://img.icons8.com/?size=100&id=19673&format=png&color=000000",
+        imgSize: 100
+    }
+
+    let isCardMode = true
+
+    return (
+        <>
+            <h1>
+                Simple Profile
+            </h1>
+            {
+                isCardMode ? (
+                    <div style={
+                            {
+                                border: "2px solid green",
+                                borderRadius: "10px",
+                                padding: "5px",
+                                textAlign: "center",
+                                width: "30%",
+                                background: "darkslategray",
+                                color: "white"
+                            }
+                        }
+                    >
+                        <Demographics user = {user}/>
+                        <Bio />
+                        <Socials user = {user}/>
+                    </div>
+                ) :
+                (
+                    <h1>Profile Mode</h1>
+                )
+            }
+        </>
+    )
+}

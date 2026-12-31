@@ -12,18 +12,34 @@ export function Socials (user) {
                     }
                 }
             >
-                <img
-                    src={userData.user.githubIcon}
-                    width={userData.user.imgSize/2}
-                />
-                <img
-                    src={userData.user.linkedinIcon}
-                    width={userData.user.imgSize/2}
-                />
-                <img
-                    src={userData.user.emailIcon}
-                    width={userData.user.imgSize/2}
-                />
+                <a
+                    href="https://github.com/DRGNCoDR"
+                    target="blank"
+                >
+                    <img
+                        src={userData.user.githubIcon}
+                        width={userData.user.imgSize / 2}
+                    />
+                </a>
+
+                <a
+                    href="https://www.linkedin.com/in/rfradella/"
+                    target="blank"
+                >
+                    <img
+                        src={userData.user.linkedinIcon}
+                        width={userData.user.imgSize / 2}
+                    />
+                </a>
+
+                <a
+                    href="mailto:fradellaray@gmail.com?subject=Clicked%20Profile%20Contact"
+                >
+                    <img
+                        src={userData.user.emailIcon}
+                        width={userData.user.imgSize / 2}
+                    />
+                </a>
             </div>
         </>
     )

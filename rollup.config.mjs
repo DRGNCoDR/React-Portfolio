@@ -17,17 +17,13 @@ export default {
         nodeResolve({
             extensions: [".js"],
         }),
-
         replace({
             'process.env.NODE_ENV': JSON.stringify("development")
         }),
-
         babel({
             presets: ["@babel/preset-react"],
         }),
-
         commonjs(),
-
         serve({
             open: true,
             verbose: true,
@@ -35,9 +31,7 @@ export default {
             host: "localhost",
             port: 3000,
         }),
-
         livereload({ watch: "dist" }),
-
         postcss({ extract: true }),
     ]
 };

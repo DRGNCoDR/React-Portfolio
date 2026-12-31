@@ -16,10 +16,12 @@ export function Demographics(user) {
                 }
             />
             <h2>
-                Ray Fradella
+                <pre>
+                    {userData.user.fname} {userData.user.lname}
+                </pre>
             </h2>
             <h4>
-                Web Developer
+                {userData.user.profession}
             </h4>
         </>
     )
