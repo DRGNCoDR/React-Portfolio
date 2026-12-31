@@ -8,7 +8,7 @@ export function Socials (user) {
                     {
                         display: "flex",
                         padding: "5px",
-                        justifyContent: "space-evenly"
+                        // justifyContent: "space-evenly"
                     }
                 }
             >
@@ -17,8 +17,8 @@ export function Socials (user) {
                     target="blank"
                 >
                     <img
-                        src={userData.user.githubIcon}
-                        width={userData.user.imgSize / 2}
+                        src={userData.user.user.githubIcon}
+                        width={userData.user.user.imgSize / 2}
                     />
                 </a>
 
@@ -27,8 +27,8 @@ export function Socials (user) {
                     target="blank"
                 >
                     <img
-                        src={userData.user.linkedinIcon}
-                        width={userData.user.imgSize / 2}
+                        src={userData.user.user.linkedinIcon}
+                        width={userData.user.user.imgSize / 2}
                     />
                 </a>
 
@@ -36,8 +36,8 @@ export function Socials (user) {
                     href="mailto:fradellaray@gmail.com?subject=Clicked%20Profile%20Contact"
                 >
                     <img
-                        src={userData.user.emailIcon}
-                        width={userData.user.imgSize / 2}
+                        src={userData.user.user.emailIcon}
+                        width={userData.user.user.imgSize / 2}
                     />
                 </a>
             </div>

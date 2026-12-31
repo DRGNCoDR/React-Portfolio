@@ -1,7 +1,8 @@
 import React from "react";
 import { Demographics } from "./comp/card/demographic";
 import { Bio } from "./comp/card/bio";
-import { Socials } from "./comp/card/socials";
+// import { Socials } from "./comp/card/socials";
+import { Skills } from "./comp/card/skills";
 
 export default function Profile() {
     const user = {
@@ -39,7 +40,8 @@ export default function Profile() {
                     >
                         <Demographics user = {user}/>
                         <Bio />
-                        <Socials user = {user}/>
+                        {/* <Socials user = {user}/> */}
+                        <Skills />
                     </div>
                 ) :
                 (
